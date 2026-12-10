@@ -7,7 +7,7 @@ export const SITE_CONFIG = {
     name: "PUBG Mobile Global Championship 2026 (PMGC)",
     location: "Istanbul, Turkey",
     startDate: "2026-11-26T00:00:00+03:00",
-    streamUrl: "https://www.youtube.com/live/C0WvVCYtL-Y",
+    streamUrl: "https://www.youtube.com/live/Os14m8zBHtI",
   },
   achievements: [
     {
