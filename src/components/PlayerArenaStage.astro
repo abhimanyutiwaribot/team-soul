@@ -16,8 +16,8 @@ const roster = [...PLAYERS, COACH];
   >
     <!-- Before kickoff: Clean Tabular Countdown -->
     <div id="countdown-ticker" class="flex flex-col items-center pointer-events-none">
-      <span class="font-hud text-[10px] sm:text-[11px] font-medium text-white/45 uppercase tracking-[0.42em] mb-1">
-        PMGC 2026
+      <span class="font-hud text-[10px] sm:text-[11px] font-medium text-white/45 uppercase tracking-[0.38em] mb-1">
+        PMGC 2026 Finals
       </span>
       <div class="flex items-baseline gap-3.5 sm:gap-5 text-white/90 font-hud tabular-nums">
         <div class="flex items-baseline">
@@ -163,7 +163,7 @@ const roster = [...PLAYERS, COACH];
     // Real-time Countdown timer logic
     const cdContainer = document.getElementById('hero-countdown');
     if (cdContainer) {
-      const targetStr = cdContainer.getAttribute('data-target') || '2026-11-26T00:00:00+03:00';
+      const targetStr = cdContainer.getAttribute('data-target') || '2026-12-11T15:55:00+05:30';
       const targetTime = new Date(targetStr).getTime();
       const tickerEl = document.getElementById('countdown-ticker');
       const liveEl = document.getElementById('countdown-live');

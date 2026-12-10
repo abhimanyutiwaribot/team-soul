@@ -4,9 +4,9 @@ export const SITE_CONFIG = {
   shortName: "Team SouL",
   tagline: "Representing India at PMGC 2026",
   event: {
-    name: "PUBG Mobile Global Championship 2026 (PMGC)",
+    name: "PUBG Mobile Global Championship 2026 (PMGC) Grand Finals",
     location: "Istanbul, Turkey",
-    startDate: "2026-11-26T00:00:00+03:00",
+    startDate: "2026-12-11T15:55:00+05:30",
     streamUrl: "https://www.youtube.com/live/Os14m8zBHtI",
   },
   achievements: [
